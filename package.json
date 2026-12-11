@@ -1,4 +1,10 @@
 {
+  {
+  "packageManager": "pnpm@8.15.0",
+  "name": "umami",
+  ...
+}
+
   "name": "umami",
   "version": "3.5.1",
   "description": "An open-source web and product analytics platform.",
