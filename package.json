@@ -1,4 +1,4 @@
-{{
+{
   "packageManager": "pnpm@8.15.0",
   "name": "umami",
   "version": "3.5.1",
