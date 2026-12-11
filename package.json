@@ -3,8 +3,7 @@
   "packageManager": "pnpm@8.15.0",
   "name": "umami",
   "private": true,
-  ...
-}
+  }
 
 
   "name": "umami",
